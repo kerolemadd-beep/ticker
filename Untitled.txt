@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TradingView Ticker</title>
+</head>
+<body>
+  <script type="module" src="https://widgets.tradingview-widget.com/w/en/tv-ticker-tape.js"></script>
+
+  <tv-ticker-tape 
+    symbols='BITSTAMP:BTCUSD,BITSTAMP:ETHUSD,CMCMARKETS:GOLD,NASDAQ:TSLA,COINBASE:ETHUSD,NASDAQ:NVDA,NASDAQ:AAPL,NASDAQ:AMZN,ECONOMICS:USINTR' 
+    item-size="compact">
+  </tv-ticker-tape>
+</body>
+</html>
